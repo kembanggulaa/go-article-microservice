@@ -4,7 +4,7 @@ import (
 	"database/sql"
 	"fmt"
 
-	"article-service/internal/models"
+	"go-article-microservice/internal/models"
 )
 
 type ArticleRepository struct {

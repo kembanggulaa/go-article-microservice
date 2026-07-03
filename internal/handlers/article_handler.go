@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"strings"
 
-	"article-service/internal/models"
-	"article-service/internal/services"
+	"go-article-microservice/internal/models"
+	"go-article-microservice/internal/services"
 )
 
 type ArticleHandler struct {

@@ -1,4 +1,4 @@
-module article-service
+module go-article-microservice
 
 go 1.25.1
 

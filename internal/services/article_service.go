@@ -3,8 +3,8 @@ package services
 import (
 	"fmt"
 
-	"article-service/internal/models"
-	"article-service/internal/repositories"
+	"go-article-microservice/internal/models"
+	"go-article-microservice/internal/repositories"
 )
 
 type ArticleService struct {

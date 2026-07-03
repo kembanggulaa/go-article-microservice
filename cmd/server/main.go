@@ -5,10 +5,10 @@ import (
 	"log"
 	"net/http"
 
-	"article-service/internal/config"
-	"article-service/internal/handlers"
-	"article-service/internal/repositories"
-	"article-service/internal/services"
+	"go-article-microservice/internal/config"
+	"go-article-microservice/internal/handlers"
+	"go-article-microservice/internal/repositories"
+	"go-article-microservice/internal/services"
 )
 
 func main() {

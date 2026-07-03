@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	"article-service/internal/models"
+	"go-article-microservice/internal/models"
 )
 
 func TestValidation(t *testing.T) {
