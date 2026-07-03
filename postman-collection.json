@@ -1,0 +1,89 @@
+{
+  "info": {
+    "name": "Article Service API",
+    "description": "Collection for testing Article Microservice",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Article",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"This is a valid article title with more than 20 characters\",\n  \"content\": \"This is a valid article content that is definitely longer than 200 characters. It needs to be very long to pass the validation check for the content field in our article model. This is a valid article content that is definitely longer than 200 characters.\",\n  \"category\": \"Technology\",\n  \"status\": \"publish\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/article",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["article"]
+        }
+      }
+    },
+    {
+      "name": "List Articles",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/article/10/0",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["article", "10", "0"]
+        }
+      }
+    },
+    {
+      "name": "Get Article by ID",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/article/1",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["article", "1"]
+        }
+      }
+    },
+    {
+      "name": "Update Article",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Updated article title with more than 20 characters\",\n  \"content\": \"Updated article content that is definitely longer than 200 characters. It needs to be very long to pass the validation check for the content field in our article model. This is a valid article content that is definitely longer than 200 characters.\",\n  \"category\": \"Science\",\n  \"status\": \"draft\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/article/1",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["article", "1"]
+        }
+      }
+    },
+    {
+      "name": "Delete Article",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "http://localhost:8080/article/1",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["article", "1"]
+        }
+      }
+    }
+  ]
+}
